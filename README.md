@@ -1,4 +1,4 @@
-# 🌌 Aetheris AI: The Future of Aetheris AI (APA)
+﻿# 🌌 Aetheris AI: The Future of Aetheris AI (APA)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square)](https://opensource.org/licenses/MIT)
 [![Python 3.9+](https://img.shields.io/badge/python-3.9+-green.svg?style=flat-square)](https://www.python.org/downloads/)
@@ -60,7 +60,7 @@ Ensure you have a self-hosted [n8n](https://docs.n8n.io/hosting/installation/) i
 
 ```bash
 # Clone the repository
-git clone https://github.com/m-shamim09/Agentic-Process-Automation
+git clone https://github.com/agentic-saim09/Agentic-Process-Automation
 cd aetheris-ai
 
 # Install specialized dependencies
@@ -130,8 +130,8 @@ If you contribute to the APA field or use this framework, please cite the founda
 
 ## Author & Contact
 
-- **Author:** Muhammad Shamim
-- **GitHub:** [@m-shamim09](https://github.com/m-shamim09)
-- **Email:** [mshamim.work@gmail.com](mailto:mshamim.work@gmail.com)
-- **Profile:** https://github.com/m-shamim09
+- **Author:** Agentic Saim
+- **GitHub:** [@agentic-saim09](https://github.com/agentic-saim09)
+- **Email:** [agenticsaim.work@gmail.com](mailto:agenticsaim.work@gmail.com)
+- **Profile:** https://github.com/agentic-saim09
 
